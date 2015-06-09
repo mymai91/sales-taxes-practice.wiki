@@ -8,10 +8,10 @@
 
 Instead of doing complicated thing:
 
-`product = item[:product].split(' ')`
-`combine_product = (EXEMPT_PRODUCT + product)`
-`filter_product = combine_product.uniq`
-`combine_product.length != filter_product.length`
+`    product = item[:product].split(' ')
+    combine_product = (EXEMPT_PRODUCT + product)
+    filter_product = combine_product.uniq
+    combine_product.length != filter_product.length`
 
 There is a `include?` build-in method of Array class.
 
