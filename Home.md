@@ -9,35 +9,35 @@
 Instead of doing complicated thing:
 
 `
-product = item[:product].split(' ')
-combine_product = (EXEMPT_PRODUCT + product)
-filter_product = combine_product.uniq
-combine_product.length != filter_product.length
+   product = item[:product].split(' ')
+   combine_product = (EXEMPT_PRODUCT + product)
+   filter_product = combine_product.uniq
+   combine_product.length != filter_product.length
 `
 
 There is a `include?` build-in method of Array class.
 
 `
-product = item[:product].split(' ')
-EXEMPT_PRODUCT.include? product
+   product = item[:product].split(' ')
+   EXEMPT_PRODUCT.include? product
 `
 
 3. Do not create object every time
 
 `
-if BillItem.new(item).bill_item?
-   item = BillItem.new(item).item
-   puts "#{ _quantity(item) }, #{ item[:product] }, #{ _price_with_sales_taxes_item(item) }"
-end
+   if BillItem.new(item).bill_item?
+      item = BillItem.new(item).item
+      puts "#{ _quantity(item) }, #{ item[:product] }, #{ _price_with_sales_taxes_item(item) }"
+   end
 `
 
 Create object like this:
 
 `
-var bill_item = BillItem.new(item)
-if bill_item.validated? # saying this item is validated or not - much clearer
-   bill_item.print() # this should be written inside BillItem class - not from outside - ENCAPSULATION
-end
+   var bill_item = BillItem.new(item)
+   if bill_item.validated? # saying this item is validated or not - much clearer
+      bill_item.print() # this should be written inside BillItem class - not from outside - ENCAPSULATION
+   end
 `
 
 4. Don't use a dictionary to store attribute of class:
@@ -51,8 +51,8 @@ How to improve?
 - Better: Pass name, quantity, price to constructor
 
 `
-def initialize(name, quantity, price)
-...
-end
+   def initialize(name, quantity, price)
+   ...
+   end
 `
  
