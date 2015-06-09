@@ -55,3 +55,5 @@ def initialize(name, quantity, price)
    ...
 end
  
+*There is another comments but I need My to start step by step before jumping into a problem like this.
+First of all, I need My to describe the project by a class diagram like this: http://en.wikipedia.org/wiki/Class_diagram`
