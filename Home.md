@@ -54,6 +54,7 @@ How to improve?
 def initialize(name, quantity, price)
    ...
 end
+```
 
 ##5. Avoid error-hazard method like this:
 
